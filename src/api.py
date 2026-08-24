@@ -1,3 +1,4 @@
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi import FastAPI
 from pydantic import BaseModel
 import joblib
@@ -16,7 +17,17 @@ app = FastAPI(
     description="API for predicting online shopping purchase likelihood",
     version="1.0.0"
 )
+# ==========================================
+# CORS CONFIGURATION
+# ==========================================
 
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 # ==========================================
 # 2. LOAD PACKAGED ML MODEL
