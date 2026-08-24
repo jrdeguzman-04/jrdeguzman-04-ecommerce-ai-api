@@ -11,3 +11,4 @@ timestamp,model_version,prediction,purchase_probability,actual_revenue
 2026-08-22T18:44:47.749743,1.0,False,0.0,False
 2026-08-22T18:46:52.361240,1.0,True,0.89,True
 2026-08-24T19:02:08.559773,1.0,False,0.29,True
+2026-08-24T19:15:34.275946,1.0,False,0.08,False
